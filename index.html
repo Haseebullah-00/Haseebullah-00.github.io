@@ -210,6 +210,7 @@ h2 { font: 700 clamp(1.9rem, 4.2vw, 3rem)/1.05 var(--display); letter-spacing: -
 .tag { font: 500 .72rem var(--mono); padding: 4px 9px; border-radius: 6px; background: color-mix(in srgb, var(--fg) 8%, transparent); }
 .repo { font-weight: 600; font-size: .92rem; color: var(--accent); text-decoration: none; display: inline-flex; gap: 6px; align-items: center; width: fit-content; }
 .repo:hover { text-decoration: underline; text-underline-offset: 3px; }
+.private { font: 500 .74rem var(--mono); letter-spacing: .04em; color: var(--mute); }
 
 /* services */
 .svc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 40px 32px; }
@@ -349,15 +350,15 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
       <span class="status"><i class="dot"></i>Available for development work</span>
       <p class="hello">Hi, I'm Haseebullah.</p>
       <h1>I build Android and <em>Kotlin Multiplatform</em> apps.</h1>
-      <p class="lede">Mobile developer and computer science student in my final year. I turn ideas into polished Jetpack Compose and Compose Multiplatform apps, with real backends, custom UI and code shared across platforms.</p>
+      <p class="lede">Mobile developer with 1 year of hands-on experience building production apps for Android and iOS with Jetpack Compose and Compose Multiplatform. Final-year computer science student who delivers clean UI and maintainable shared code.</p>
       <div class="cta">
         <a class="btn primary" href="#work">See my work</a>
         <a class="btn ghost" href="#contact">Hire me</a>
       </div>
       <ul class="proof">
-        <li><b>6</b><span>featured apps</span></li>
-        <li><b>Android + KMP</b><span>core focus</span></li>
-        <li><b>Full-stack</b><span>ASP.NET backends</span></li>
+        <li><b>7</b><span>production KMP apps</span></li>
+        <li><b>1 year</b><span>hands-on experience</span></li>
+        <li><b>Android + iOS</b><span>one shared codebase</span></li>
       </ul>
     </div>
 
@@ -381,10 +382,10 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
 <div class="band" aria-label="Technologies I work with">
   <div class="track">
     <div>
-      <span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Kotlin Multiplatform</span><span>Coroutines and Flow</span><span>Ktor</span><span>MVVM</span><span>Material 3</span><span>ASP.NET</span><span>REST APIs</span><span>Figma</span><span>Git</span>
+      <span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Kotlin Multiplatform</span><span>Coroutines and Flow</span><span>Ktor</span><span>MVVM</span><span>Material 3</span><span>Koin</span><span>REST APIs</span><span>Figma</span><span>Git</span>
     </div>
     <div aria-hidden="true">
-      <span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Kotlin Multiplatform</span><span>Coroutines and Flow</span><span>Ktor</span><span>MVVM</span><span>Material 3</span><span>ASP.NET</span><span>REST APIs</span><span>Figma</span><span>Git</span>
+      <span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Kotlin Multiplatform</span><span>Coroutines and Flow</span><span>Ktor</span><span>MVVM</span><span>Material 3</span><span>Koin</span><span>REST APIs</span><span>Figma</span><span>Git</span>
     </div>
   </div>
 </div>
@@ -394,44 +395,218 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
     <div class="sec-head">
       <div>
         <p class="eyebrow">Selected work</p>
-        <h2>Apps I've built</h2>
+        <h2>Apps I've worked on</h2>
       </div>
-      <p class="sec-note">Screens shown are simplified illustrations of each app, not screenshots.</p>
+      <p class="sec-note">Production apps from my work as a mobile developer, plus AgriSaathi. Screens shown are simplified illustrations, not screenshots.</p>
     </div>
 
     <div class="filters" role="group" aria-label="Filter projects">
       <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" type="button" data-filter="kmp" aria-pressed="false">Kotlin Multiplatform</button>
       <button class="chip" type="button" data-filter="android" aria-pressed="false">Android</button>
-      <button class="chip" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
     </div>
 
     <div class="grid" id="projects">
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t3)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-fg" x="36" y="32" width="40" height="7" rx="3.5"/>
+            <circle class="s-card" cx="120" cy="36" r="6"/>
+            <rect class="s-card" x="34" y="46" width="90" height="16" rx="8"/>
+            <circle class="s-mute" cx="45" cy="54" r="3.5"/>
+            <rect class="s-card" x="34" y="68" width="28" height="28" rx="8"/>
+            <rect class="s-card" x="65" y="68" width="28" height="28" rx="8"/>
+            <rect class="s-card" x="96" y="68" width="28" height="28" rx="8"/>
+            <path class="s-acc" d="M41 85l7-2 3-8 2 1-1 6 5-1 1-3 2 0-1 5-14 4z"/>
+            <rect class="s-warm" x="72" y="76" width="14" height="10" rx="3"/>
+            <path class="s-stroke-acc" d="M110 75v16M102 83h16" style="stroke-width:4;stroke-linecap:round"/>
+            <rect class="s-card" x="34" y="100" width="43" height="28" rx="8"/>
+            <rect class="s-card" x="81" y="100" width="43" height="28" rx="8"/>
+            <rect class="s-acc" x="40" y="108" width="18" height="6" rx="3"/>
+            <rect class="s-mute" x="40" y="118" width="28" height="4" rx="2"/>
+            <rect class="s-warm" x="87" y="108" width="18" height="6" rx="3"/>
+            <rect class="s-mute" x="87" y="118" width="28" height="4" rx="2"/>
+            <rect class="s-acc" x="34" y="134" width="90" height="12" rx="6"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Lifestyle</span>
+          <h3>KynexGo</h3>
+          <p>An all-in-one lifestyle app for booking hotels and flight tickets, ordering food and pharmacy items, and grocery shopping from a single platform.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">Koin</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t4)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-fg" x="36" y="32" width="34" height="7" rx="3.5"/>
+            <circle class="s-warm" cx="118" cy="36" r="6"/>
+            <rect class="s-card" x="34" y="48" width="90" height="56" rx="10"/>
+            <rect class="s-mute" x="42" y="56" width="30" height="4" rx="2"/>
+            <rect class="s-fg" x="42" y="64" width="46" height="8" rx="4"/>
+            <polygon class="s-accsoft" points="42,96 56,90 68,92 80,82 94,84 106,72 116,70 116,98 42,98"/>
+            <polyline class="s-line" points="42,96 56,90 68,92 80,82 94,84 106,72 116,70"/>
+            <rect class="s-acc" x="34" y="112" width="43" height="16" rx="8"/>
+            <rect class="s-outline" x="81.75" y="112.75" width="41.5" height="14.5" rx="7.25"/>
+            <rect class="s-card" x="34" y="134" width="90" height="14" rx="7"/>
+            <circle class="s-warm" cx="43" cy="141" r="3.5"/>
+            <rect class="s-mute" x="52" y="139" width="40" height="4" rx="2"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Fintech</span>
+          <h3>Simodi Gold</h3>
+          <p>A digital app for buying, selling and holding real 24K physical gold and silver, with live prices, order placement and transparent transaction records.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">MVVM</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
 
       <article class="card" data-cat="kmp" style="--tint:var(--t1)">
         <div class="stage">
           <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
             <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
             <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
-            <rect class="s-fg" x="36" y="32" width="38" height="7" rx="3.5"/>
-            <circle class="s-card" cx="120" cy="36" r="6"/>
-            <rect class="s-card" x="34" y="52" width="90" height="48" rx="8"/>
-            <polygon class="s-accsoft" points="40,92 54,80 66,86 80,68 94,74 108,60 118,64 118,96 40,96"/>
-            <polyline class="s-line" points="40,92 54,80 66,86 80,68 94,74 108,60 118,64"/>
-            <rect class="s-card" x="34" y="108" width="43" height="34" rx="8"/>
-            <rect class="s-card" x="81" y="108" width="43" height="34" rx="8"/>
-            <rect class="s-acc" x="40" y="116" width="18" height="6" rx="3"/>
-            <rect class="s-mute" x="40" y="128" width="28" height="4" rx="2"/>
-            <rect class="s-warm" x="87" y="116" width="18" height="6" rx="3"/>
-            <rect class="s-mute" x="87" y="128" width="28" height="4" rx="2"/>
+            <rect class="s-fg" x="36" y="32" width="44" height="7" rx="3.5"/>
+            <circle class="s-acc" cx="44" cy="56" r="9"/>
+            <circle class="s-warm" cx="67" cy="56" r="9"/>
+            <circle class="s-card" cx="90" cy="56" r="9"/>
+            <circle class="s-outline" cx="113" cy="56" r="8.5"/>
+            <path class="s-plus" d="M113 52v8M109 56h8" style="stroke:var(--scr-mute)"/>
+            <rect class="s-card" x="34" y="74" width="90" height="34" rx="8"/>
+            <polyline class="s-line" points="40,98 52,92 60,96 70,84 80,90 92,80 102,86 118,82"/>
+            <rect class="s-card" x="34" y="114" width="90" height="16" rx="8"/>
+            <rect class="s-acc" x="40" y="120" width="18" height="4" rx="2"/>
+            <rect class="s-mute" x="64" y="120" width="40" height="4" rx="2"/>
+            <rect class="s-card" x="34" y="134" width="90" height="16" rx="8"/>
+            <rect class="s-warm" x="40" y="140" width="18" height="4" rx="2"/>
           </svg>
         </div>
         <div class="card-body">
-          <span class="kind">Kotlin Multiplatform · Health</span>
+          <span class="kind">KMP · Android &amp; iOS · Health</span>
           <h3>Kinstat</h3>
-          <p>A health and medical app built with Kotlin Multiplatform. I built reusable Compose components and connected the screens to a backend API.</p>
-          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">MVVM</span></div>
-          <a class="repo" data-repo="kinstat" href="#">View repository <span aria-hidden="true">↗</span></a>
+          <p>A family health app where users add family members and track each person's health records in one place.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">MVVM</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t5)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-card" x="27" y="21" width="106" height="78"/>
+            <path class="s-dash" d="M46 86Q60 50 88 62T114 36"/>
+            <circle class="s-acc" cx="114" cy="36" r="5"/>
+            <circle class="s-warm" cx="46" cy="86" r="4"/>
+            <rect class="s-bg" x="34" y="92" width="90" height="38" rx="10"/>
+            <circle class="s-acc" cx="48" cy="106" r="8"/>
+            <rect class="s-fg" x="62" y="101" width="38" height="5" rx="2.5"/>
+            <rect class="s-mute" x="62" y="110" width="26" height="4" rx="2"/>
+            <rect class="s-warm" x="106" y="102" width="12" height="6" rx="3"/>
+            <rect class="s-acc" x="40" y="118" width="78" height="8" rx="4"/>
+            <rect class="s-card" x="34" y="136" width="90" height="12" rx="6"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Services</span>
+          <h3>ComfortLife</h3>
+          <p>An on-demand home services app for booking cleaning, repair, beauty and fitness professionals, with live tracking and secure payments.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">Koin</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t6)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-fg" x="36" y="32" width="38" height="7" rx="3.5"/>
+            <circle class="s-ring-track" cx="80" cy="74" r="24" stroke-width="7"/>
+            <circle class="s-ring" cx="80" cy="74" r="24" stroke-width="7" stroke-dasharray="110 151" transform="rotate(-90 80 74)"/>
+            <rect class="s-fg" x="68" y="70" width="24" height="7" rx="3.5"/>
+            <rect class="s-card" x="34" y="108" width="90" height="18" rx="9"/>
+            <rect class="s-mute" x="42" y="115" width="40" height="4" rx="2"/>
+            <rect class="s-acc" x="100" y="111" width="20" height="12" rx="6"/>
+            <circle class="s-bg" cx="114" cy="117" r="4"/>
+            <rect class="s-card" x="34" y="130" width="90" height="18" rx="9"/>
+            <rect class="s-mute" x="42" y="137" width="32" height="4" rx="2"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Wellness</span>
+          <h3>Hadify</h3>
+          <p>An employee wellness app that helps organizations understand workforce well-being, with a focus mode that blocks distracting apps.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Canvas</span><span class="tag">MVVM</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t2)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-fg" x="36" y="32" width="36" height="7" rx="3.5"/>
+            <rect class="s-card" x="34" y="46" width="16" height="22" rx="6"/>
+            <rect class="s-acc" x="53" y="46" width="16" height="22" rx="6"/>
+            <rect class="s-card" x="72" y="46" width="16" height="22" rx="6"/>
+            <rect class="s-card" x="91" y="46" width="16" height="22" rx="6"/>
+            <rect class="s-card" x="110" y="46" width="14" height="22" rx="6"/>
+            <rect class="s-card" x="34" y="76" width="90" height="22" rx="8"/>
+            <circle class="s-warm" cx="46" cy="87" r="6"/>
+            <rect class="s-fg" x="58" y="82" width="38" height="5" rx="2.5"/>
+            <rect class="s-mute" x="58" y="90" width="26" height="4" rx="2"/>
+            <rect class="s-card" x="34" y="104" width="90" height="22" rx="8"/>
+            <circle class="s-acc" cx="46" cy="115" r="6"/>
+            <rect class="s-fg" x="58" y="110" width="32" height="5" rx="2.5"/>
+            <rect class="s-mute" x="58" y="118" width="22" height="4" rx="2"/>
+            <rect class="s-acc" x="34" y="134" width="90" height="12" rx="6"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Animal care</span>
+          <h3>Canter</h3>
+          <p>A horse care app where owners add their horses and book breeding and mating, vet consultations and stable stays.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">Koin</span></div>
+          <span class="private">Production app · source private</span>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kmp" style="--tint:var(--t4)">
+        <div class="stage">
+          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
+            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
+            <rect class="s-fg" x="36" y="32" width="42" height="7" rx="3.5"/>
+            <rect class="s-card" x="34" y="46" width="90" height="40" rx="10"/>
+            <circle class="s-warm" cx="56" cy="66" r="13"/>
+            <rect class="s-fg" x="76" y="58" width="38" height="5" rx="2.5"/>
+            <rect class="s-mute" x="76" y="67" width="28" height="4" rx="2"/>
+            <rect class="s-acc" x="76" y="75" width="18" height="5" rx="2.5"/>
+            <rect class="s-card" x="34" y="92" width="90" height="26" rx="8"/>
+            <rect class="s-acc" x="42" y="99" width="14" height="12" rx="2"/>
+            <path class="s-tick" d="M42 103h14M49 99v12" style="stroke:var(--scr-bg)"/>
+            <rect class="s-fg" x="62" y="100" width="40" height="5" rx="2.5"/>
+            <rect class="s-mute" x="62" y="108" width="30" height="4" rx="2"/>
+            <rect class="s-acc" x="34" y="126" width="90" height="16" rx="8"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="kind">KMP · Android &amp; iOS · Food</span>
+          <h3>Pickit</h3>
+          <p>A food ordering app for ordering from restaurants, with the option to send a meal as a gift to someone else.</p>
+          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">Compose Multiplatform</span><span class="tag">Ktor</span><span class="tag">MVVM</span></div>
+          <span class="private">Production app · source private</span>
         </div>
       </article>
 
@@ -460,122 +635,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
           <h3>AgriSaathi</h3>
           <p>A farmer-friendly app for activity logging, AI disease detection, weather, yield prediction and profit and expense tracking. The interface is kept simple for people who don't use many apps.</p>
           <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">UI/UX</span></div>
-          <a class="repo" data-repo="agrisaathi" href="#">View repository <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="card" data-cat="kmp" style="--tint:var(--t3)">
-        <div class="stage">
-          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
-            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
-            <rect class="s-card" x="34" y="34" width="90" height="18" rx="9"/>
-            <circle class="s-mute" cx="45" cy="43" r="3.5"/>
-            <rect class="s-acc" x="34" y="60" width="26" height="14" rx="7"/>
-            <rect class="s-outline" x="64.75" y="60.75" width="25.5" height="12.5" rx="6.25"/>
-            <rect class="s-outline" x="94.75" y="60.75" width="25.5" height="12.5" rx="6.25"/>
-            <rect class="s-card" x="34" y="84" width="22" height="22" rx="6"/>
-            <rect class="s-fg" x="62" y="88" width="42" height="5" rx="2.5"/>
-            <rect class="s-mute" x="62" y="97" width="28" height="4" rx="2"/>
-            <rect class="s-acc" x="108" y="90" width="16" height="6" rx="3"/>
-            <rect class="s-card" x="34" y="114" width="22" height="22" rx="6"/>
-            <rect class="s-fg" x="62" y="118" width="36" height="5" rx="2.5"/>
-            <rect class="s-mute" x="62" y="127" width="24" height="4" rx="2"/>
-            <rect class="s-acc" x="108" y="120" width="16" height="6" rx="3"/>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="kind">Kotlin Multiplatform · Retail</span>
-          <h3>Kullo pharmacy search</h3>
-          <p>A pharmacy category search screen with Filter, Budget and Sort chips. It was built inside an approved design, so the work was state, filtering and sorting logic while the UI stayed exactly as specified.</p>
-          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose Multiplatform</span><span class="tag">State handling</span></div>
-          <a class="repo" data-repo="kullo-pharmacy" href="#">View repository <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="card" data-cat="android" style="--tint:var(--t4)">
-        <div class="stage">
-          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
-            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
-            <rect class="s-fg" x="58" y="34" width="44" height="8" rx="4"/>
-            <rect class="s-mute" x="48" y="48" width="64" height="4" rx="2"/>
-            <rect class="s-card" x="36" y="62" width="18" height="24" rx="6"/>
-            <rect class="s-card" x="58" y="62" width="18" height="24" rx="6"/>
-            <rect class="s-card" x="80" y="62" width="18" height="24" rx="6"/>
-            <rect class="s-card" x="102" y="62" width="18" height="24" rx="6"/>
-            <rect class="s-stroke-acc" x="36.75" y="62.75" width="16.5" height="22.5" rx="5.25"/>
-            <rect class="s-stroke-acc" x="58.75" y="62.75" width="16.5" height="22.5" rx="5.25"/>
-            <circle class="s-fg" cx="45" cy="74" r="2.5"/>
-            <circle class="s-fg" cx="67" cy="74" r="2.5"/>
-            <rect class="s-acc" x="34" y="100" width="92" height="20" rx="10"/>
-            <rect class="s-bg" x="64" y="108" width="32" height="4" rx="2"/>
-            <rect class="s-mute" x="56" y="132" width="48" height="4" rx="2"/>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="kind">Android · Authentication</span>
-          <h3>Sign-in and OTP flow</h3>
-          <p>A multi-screen authentication flow in Jetpack Compose with login, OTP verification and a language-selection bottom sheet.</p>
-          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Navigation</span></div>
-          <a class="repo" data-repo="compose-auth-flow" href="#">View repository <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="card" data-cat="kmp fullstack" style="--tint:var(--t5)">
-        <div class="stage">
-          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
-            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
-            <rect class="s-fg" x="36" y="32" width="40" height="7" rx="3.5"/>
-            <rect class="s-card" x="34" y="48" width="90" height="40" rx="10"/>
-            <rect class="s-fg" x="42" y="56" width="44" height="6" rx="3"/>
-            <rect class="s-mute" x="42" y="68" width="64" height="4" rx="2"/>
-            <rect class="s-acc" x="42" y="77" width="30" height="5" rx="2.5"/>
-            <circle class="s-acc" cx="42" cy="104" r="5.5"/>
-            <path class="s-tick" d="M39.5 104l2 2 3.5-4"/>
-            <rect class="s-fg" x="54" y="102" width="40" height="4" rx="2"/>
-            <circle class="s-acc" cx="42" cy="120" r="5.5"/>
-            <path class="s-tick" d="M39.5 120l2 2 3.5-4"/>
-            <rect class="s-fg" x="54" y="118" width="34" height="4" rx="2"/>
-            <circle class="s-outline" cx="42" cy="136" r="5"/>
-            <rect class="s-mute" x="54" y="134" width="30" height="4" rx="2"/>
-            <circle class="s-acc" cx="114" cy="130" r="12"/>
-            <path class="s-plus" d="M114 124v12M108 130h12"/>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="kind">Full-stack · University project</span>
-          <h3>Lesson Maker</h3>
-          <p>A lesson-making app built as a university full-stack project, with a Kotlin Multiplatform frontend and an ASP.NET backend.</p>
-          <div class="tags"><span class="tag">Kotlin Multiplatform</span><span class="tag">ASP.NET</span><span class="tag">REST API</span></div>
-          <a class="repo" data-repo="lesson-maker" href="#">View repository <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="card" data-cat="kmp" style="--tint:var(--t6)">
-        <div class="stage">
-          <svg viewBox="0 0 160 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-            <rect class="dev" x="22" y="16" width="116" height="300" rx="18"/>
-            <rect class="s-bg" x="27" y="21" width="106" height="300" rx="14"/>
-            <rect class="s-card" x="34" y="34" width="90" height="16" rx="8"/>
-            <rect class="s-acc" x="36" y="36" width="28" height="12" rx="6"/>
-            <circle class="s-ring-track" cx="62" cy="88" r="22" stroke-width="7"/>
-            <circle class="s-ring" cx="62" cy="88" r="22" stroke-width="7" stroke-dasharray="97 139" transform="rotate(-90 62 88)"/>
-            <circle class="s-ring-track" cx="62" cy="88" r="13" stroke-width="5"/>
-            <circle class="s-ring-warm" cx="62" cy="88" r="13" stroke-width="5" stroke-dasharray="46 82" transform="rotate(-90 62 88)"/>
-            <path class="s-dash" d="M96 124Q102 90 122 82"/>
-            <circle class="s-acc" cx="122" cy="82" r="3.5"/>
-            <circle class="s-mute" cx="96" cy="124" r="3"/>
-            <rect class="s-card" x="34" y="122" width="52" height="16" rx="8"/>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="kind">Kotlin Multiplatform · Lifestyle</span>
-          <h3>Flight, food and fitness</h3>
-          <p>A multiplatform app that combines flight booking, food and fitness features, with custom UI components drawn on Canvas.</p>
-          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose Multiplatform</span><span class="tag">Canvas</span></div>
-          <a class="repo" data-repo="flight-food-fitness" href="#">View repository <span aria-hidden="true">↗</span></a>
+          <span class="private">Android project · source private</span>
         </div>
       </article>
 
@@ -611,7 +671,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
       <div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0V7z"/><path d="M12 16v5"/></svg>
         <h3>Backend integration</h3>
-        <p>Apps connected to REST APIs with Ktor, including ASP.NET backends I build myself.</p>
+        <p>Apps connected to REST APIs with Ktor, covering authentication, OTP flows, live data and payments.</p>
       </div>
     </div>
   </div>
@@ -747,9 +807,10 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
           <li><b>Kotlin Multiplatform</b><span>commonMain, expect/actual</span></li>
           <li><b>MVVM</b><span>StateFlow, one-way data</span></li>
           <li><b>Ktor</b><span>REST, JSON serialization</span></li>
+          <li><b>Koin</b><span>dependency injection</span></li>
           <li><b>Git and GitHub</b><span>branches, pull requests</span></li>
         </ul>
-        <p class="also">Also used: Java, C# with ASP.NET, REST APIs, Figma, Android Studio.</p>
+        <p class="also">Also used: Xcode and Darwin networking for KMP iOS builds, Java, C# with ASP.NET, Figma, Android Studio.</p>
       </div>
       <div class="tool-col">
         <h3>Learning next</h3>
@@ -768,14 +829,15 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--mu
   <div class="wrap about">
     <div>
       <p class="eyebrow">About</p>
-      <h2 style="margin-bottom:24px">A student who ships</h2>
-      <p>I'm in my final year of a computer science degree, working on my Final Year Project alongside the apps above. I started with Android and moved into Kotlin Multiplatform because sharing logic and UI across platforms is a better use of a small team's time.</p>
+      <h2 style="margin-bottom:24px">A developer who ships</h2>
+      <p>For the past year I've worked as a mobile application developer, building and shipping Kotlin Multiplatform apps that share UI and business logic across Android and iOS, while finishing the final year of my computer science degree. I started with Android and moved into Kotlin Multiplatform because sharing logic and UI across platforms is a better use of a small team's time.</p>
       <p>I care about screens that feel finished: sensible state, clean components and layouts that hold up on real devices. I'm looking for projects and teams where I can keep building production Android and KMP apps.</p>
     </div>
     <dl class="dl">
       <dt>Studying</dt><dd>Computer science, final year</dd>
       <dt>Focus</dt><dd>Android and Kotlin Multiplatform</dd>
-      <dt>Now</dt><dd>Final Year Project</dd>
+      <dt>Experience</dt><dd>1 year, Android and KMP</dd>
+      <dt>Based in</dt><dd>Rawalpindi, Pakistan</dd>
       <dt>Available for</dt><dd>Android and KMP development, full-time or freelance</dd>
     </dl>
   </div>
